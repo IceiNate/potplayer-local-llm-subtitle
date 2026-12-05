@@ -1,0 +1,15 @@
+# Build / packaging artifacts
+*.zip
+*.7z
+*.tar.gz
+*.exe
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# AngelScript host leftovers
+*.log
