@@ -2,9 +2,9 @@
 	SubtitleTranslate - Ollama
 	Local LLM subtitle translation for PotPlayer.
 
-	Pipeline: PotPlayer built-in Whisper ASR (D:\PotPlayer\Module\Whisper) produces
-	the source subtitle line, then this plugin sends it to a local Ollama server and
-	returns the translated text.
+	Pipeline: PotPlayer built-in Whisper ASR (installed under PotPlayer's own
+	Module\Whisper directory) produces the source subtitle line, then this plugin
+	sends it to a local Ollama server and returns the translated text.
 
 	Login dialog:
 		User field     -> server base URL, default http://127.0.0.1:11434
